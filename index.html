@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="TubeSaver helps you preview YouTube videos and access official options for saving your own uploads.">
+<meta name="keywords" content="YouTube video preview, video link checker, TubeSaver">
+<meta name="theme-color" content="#101827">
+<title>TubeSaver — Video Link Preview</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="logo">▶</span> Tube<span>Saver</span></a>
+<nav><a href="#how">How it works</a><a href="about.html">About</a><a href="contact.html">Contact</a><button id="themeBtn" class="theme" aria-label="Toggle theme">☾</button></nav></header>
+<main>
+<section class="hero">
+<div class="eyebrow"><span></span> SIMPLE VIDEO LINK TOOL</div>
+<h1>Video links, <em>made simple.</em></h1>
+<p class="sub">Paste a YouTube link to preview the video, check its details and open official save options for your own uploads.</p>
+<div class="tool">
+<label for="videoUrl">Paste YouTube video URL</label>
+<div class="inputrow"><input id="videoUrl" type="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="url"><button id="previewBtn">Preview <b>→</b></button></div>
+<div class="hint">Supports youtube.com, youtu.be and YouTube Shorts links.</div>
+<div id="error" class="error" role="alert"></div>
+</div>
+<div id="result" class="result hidden">
+<div class="preview-grid"><div class="thumb-wrap"><img id="thumb" alt="Video thumbnail"><span class="playmark">▶</span></div>
+<div class="details"><div class="success">✓ VIDEO LINK DETECTED</div><h2 id="videoTitle">YouTube video</h2><p id="videoId"></p><div class="actions"><a id="watchLink" class="btn primary" target="_blank" rel="noopener">Watch on YouTube ↗</a><button id="copyBtn" class="btn secondary">Copy video link</button></div></div></div>
+<div class="notice"><strong>Want to save this video?</strong><p>For videos you uploaded, use YouTube Studio to download your original upload. For other videos, use YouTube's official offline features where available or get permission from the creator.</p>
+<div class="actions"><a class="btn primary" href="https://studio.youtube.com/" target="_blank" rel="noopener">Open YouTube Studio ↗</a><a class="btn secondary" href="https://takeout.google.com/" target="_blank" rel="noopener">Google Takeout ↗</a></div></div>
+<div class="embed"><h3>Video preview</h3><div class="player"><iframe id="player" title="YouTube video preview" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div>
+</div>
+</section>
+<section class="features" id="how"><div class="section-head"><span>BUILT FOR EVERY DEVICE</span><h2>Everything starts with a link.</h2><p>A clean, quick way to inspect a YouTube URL before opening the original video.</p></div>
+<div class="cards"><article><div class="ico">⌁</div><h3>Easy link check</h3><p>Paste a standard YouTube, Shorts or youtu.be URL and identify its video ID.</p></article><article><div class="ico">▣</div><h3>Instant preview</h3><p>See the available thumbnail and watch the video in an embedded player.</p></article><article><div class="ico">↗</div><h3>Official save options</h3><p>Quick access to YouTube Studio and Google Takeout for your own content.</p></article></div>
+</section>
+<section class="steps"><h2>How it works</h2><div class="step-row"><div><b>01</b><h3>Copy a video URL</h3><p>Copy the link from YouTube's Share menu or browser address bar.</p></div><div><b>02</b><h3>Paste it here</h3><p>TubeSaver checks the URL and displays a video preview.</p></div><div><b>03</b><h3>Choose an official option</h3><p>Watch the video or manage your own uploads through YouTube.</p></div></div></section>
+<section class="faq"><h2>Frequently asked questions</h2><details><summary>Can I download any YouTube video here?</summary><p>No. This site previews YouTube links and provides official options. Downloading is available through YouTube's permitted features or for content you are authorized to save.</p></details><details><summary>How do I download my own upload?</summary><p>Open YouTube Studio, go to Content, open the video's menu and choose Download. Google Takeout can also export your YouTube data.</p></details><details><summary>Does TubeSaver host videos?</summary><p>No. Video playback is embedded from YouTube. TubeSaver does not host or store video files.</p></details></section>
+</main>
+<footer><a class="brand" href="index.html">▶ Tube<span>Saver</span></a><div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div><p>© <span id="year"></span> TubeSaver. Not affiliated with YouTube or Google.</p></footer>
+<script src="script.js"></script>
+</body></html>
